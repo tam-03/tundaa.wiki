@@ -9,5 +9,5 @@
 
 [項目を埋めるだけで相手方に伝わる文章が生成される機能]が備わっている事が特徴です。
 
-## ER図(2021/4/5日)
-[![Image from Gyazo](https://i.gyazo.com/b9990aa6606419c5515f10421f01baa4.jpg)](https://gyazo.com/b9990aa6606419c5515f10421f01baa4)
+## ER図
+[![Image from Gyazo](https://i.gyazo.com/87d8383ec4ea1cc85fb2ce9e1ef2a584.jpg)](https://gyazo.com/87d8383ec4ea1cc85fb2ce9e1ef2a584)
